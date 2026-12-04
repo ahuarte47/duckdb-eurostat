@@ -8,6 +8,10 @@ This is an extension for DuckDB for reading data from EUROSTAT database using SQ
 
 Eurostat develops harmonised definitions, classifications and methodologies for the production of European official statistics, in cooperation with national statistical authorities. It calculates aggregate data for the European Union and eurozone, using data collected by national statistical authorities according to the harmonised standards. Eurostat makes European statistics freely available to decision‑makers and citizens via the Eurostat website, social media and other channels.
 
+> **Not an official Eurostat product.** An independent set of utilities for accessing the
+> Eurostat API, not developed or supported by the Eurostat team. For help with
+> Eurostat itself, use the Eurostat helpdesk.
+
 ## How do I get it?
 
 ### Loading from community
